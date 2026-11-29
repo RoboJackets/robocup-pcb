@@ -2002,6 +2002,17 @@
 		)
 		(uuid "f0c60eac-86cd-4f29-86fe-ef7e7a08ce82")
 	)
+	(text "Selectable output power"
+		(exclude_from_sim no)
+		(at 64.77 125.476 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "f6949adb-5052-4d2d-9907-ef2b608e294d")
+	)
 	(junction
 		(at 187.96 88.9)
 		(diameter 0)
@@ -2013,6 +2024,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "0c1b2ddc-bf92-456f-9d01-dfe7cb8d3fe0")
+	)
+	(junction
+		(at 63.5 133.35)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "0ebf5186-6720-4f5b-80b6-a0182e29a78d")
 	)
 	(junction
 		(at 147.32 99.06)
@@ -2282,27 +2299,7 @@
 	)
 	(wire
 		(pts
-			(xy 69.85 130.81) (xy 69.85 128.27)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "48675654-2d90-44ae-afcf-34882b81da74")
-	)
-	(wire
-		(pts
-			(xy 72.39 130.81) (xy 69.85 130.81)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "49e20a4e-1384-43a9-9f8b-383907cb6650")
-	)
-	(wire
-		(pts
-			(xy 63.5 133.35) (xy 72.39 133.35)
+			(xy 63.5 135.89) (xy 72.39 135.89)
 		)
 		(stroke
 			(width 0)
@@ -2342,13 +2339,23 @@
 	)
 	(wire
 		(pts
-			(xy 63.5 135.89) (xy 72.39 135.89)
+			(xy 63.5 138.43) (xy 72.39 138.43)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "6582ca60-13a0-4505-9230-48682dad6774")
+	)
+	(wire
+		(pts
+			(xy 63.5 133.35) (xy 72.39 133.35)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "68687aa8-7d54-413e-8ac7-2e9a6df919f9")
 	)
 	(wire
 		(pts
@@ -2419,6 +2426,16 @@
 			(type default)
 		)
 		(uuid "83142804-bda3-4492-94a1-471920683d2c")
+	)
+	(wire
+		(pts
+			(xy 53.34 133.35) (xy 63.5 133.35)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "864f950d-5301-46fd-b8b5-e92697c56f62")
 	)
 	(wire
 		(pts
@@ -2502,7 +2519,7 @@
 	)
 	(wire
 		(pts
-			(xy 69.85 138.43) (xy 69.85 140.97)
+			(xy 69.85 140.97) (xy 69.85 143.51)
 		)
 		(stroke
 			(width 0)
@@ -2582,7 +2599,7 @@
 	)
 	(wire
 		(pts
-			(xy 72.39 138.43) (xy 69.85 138.43)
+			(xy 72.39 140.97) (xy 69.85 140.97)
 		)
 		(stroke
 			(width 0)
@@ -3019,7 +3036,7 @@
 	)
 	(hierarchical_label "EXT0_SDA"
 		(shape bidirectional)
-		(at 63.5 133.35 180)
+		(at 63.5 135.89 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3041,7 +3058,7 @@
 	)
 	(hierarchical_label "EXT0_SCL"
 		(shape bidirectional)
-		(at 63.5 135.89 180)
+		(at 63.5 138.43 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3282,84 +3299,6 @@
 			(project "robocup-speaker-breakout"
 				(path "/a3f1de9d-86f9-480f-aa9d-dbab770cefa0/71ff12f5-65d2-407b-b982-46d7b3105403"
 					(reference "#PWR029")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:+5V")
-		(at 69.85 128.27 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "0455f165-8ac2-45d2-8e8e-97e100af030f")
-		(property "Reference" "#PWR059"
-			(at 69.85 132.08 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+5V"
-			(at 69.85 123.19 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 69.85 128.27 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 69.85 128.27 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+5V\""
-			(at 69.85 128.27 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "f33271d4-a662-4933-bce5-3ea15c44a57d")
-		)
-		(instances
-			(project "robocup-speaker-breakout"
-				(path "/a3f1de9d-86f9-480f-aa9d-dbab770cefa0/71ff12f5-65d2-407b-b982-46d7b3105403"
-					(reference "#PWR059")
 					(unit 1)
 				)
 			)
@@ -3857,7 +3796,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 69.85 140.97 0)
+		(at 69.85 143.51 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3868,7 +3807,7 @@
 		(fields_autoplaced yes)
 		(uuid "2884e6b2-1f5f-4581-bb29-114ce4684bef")
 		(property "Reference" "#PWR060"
-			(at 69.85 147.32 0)
+			(at 69.85 149.86 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3879,7 +3818,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 69.85 146.05 0)
+			(at 69.85 148.59 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3889,7 +3828,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 69.85 140.97 0)
+			(at 69.85 143.51 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3900,7 +3839,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 69.85 140.97 0)
+			(at 69.85 143.51 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3911,7 +3850,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 69.85 140.97 0)
+			(at 69.85 143.51 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4548,6 +4487,84 @@
 		)
 	)
 	(symbol
+		(lib_id "power:+5V")
+		(at 63.5 125.73 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "4e838182-d0ed-431f-a0e6-dd8675c8a8ad")
+		(property "Reference" "#PWR059"
+			(at 63.5 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+5V"
+			(at 63.5 120.65 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 63.5 125.73 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 63.5 125.73 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+5V\""
+			(at 63.5 125.73 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "803857ae-abeb-43cd-bbc2-7bed2a4b8e9e")
+		)
+		(instances
+			(project "robocup-speaker-breakout"
+				(path "/a3f1de9d-86f9-480f-aa9d-dbab770cefa0/71ff12f5-65d2-407b-b982-46d7b3105403"
+					(reference "#PWR059")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:C")
 		(at 82.55 96.52 0)
 		(unit 1)
@@ -5000,6 +5017,132 @@
 			(project "robocup-speaker-breakout"
 				(path "/a3f1de9d-86f9-480f-aa9d-dbab770cefa0/71ff12f5-65d2-407b-b982-46d7b3105403"
 					(reference "R13")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 63.5 129.54 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "57669ab7-fe31-41db-8675-32587b47b85b")
+		(property "Reference" "R23"
+			(at 66.04 128.2699 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "0"
+			(at 66.04 130.8099 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 65.278 129.54 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://industrial.panasonic.com/ww/products/pt/general-purpose-chip-resistors/models/ERJ2GE0R00X"
+			(at 63.5 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "0 Ohms Jumper Chip Resistor 0402 (1005 Metric) Automotive AEC-Q200 Thick Film"
+			(at 63.5 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Vendor P/N" "P0.0JCT-ND"
+			(at 63.5 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer P/N" "ERJ-2GE0R00X"
+			(at 63.5 129.54 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KLC_S4.2_DVDD" ""
+			(at 63.5 129.54 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KLC_S4.2_VREG_VOUT" ""
+			(at 63.5 129.54 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "7e5c7235-05a8-4383-8d91-5716a25d7a86")
+		)
+		(pin "1"
+			(uuid "f126ec63-128d-4002-8b19-681a1688ced1")
+		)
+		(instances
+			(project "robocup-speaker-breakout"
+				(path "/a3f1de9d-86f9-480f-aa9d-dbab770cefa0/71ff12f5-65d2-407b-b982-46d7b3105403"
+					(reference "R23")
 					(unit 1)
 				)
 			)
@@ -6232,7 +6375,7 @@
 	)
 	(symbol
 		(lib_id "Connector:Conn_01x04_Socket")
-		(at 77.47 133.35 0)
+		(at 77.47 135.89 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6243,17 +6386,6 @@
 		(fields_autoplaced yes)
 		(uuid "7557c81f-e1a3-45d7-9380-cd1f576df650")
 		(property "Reference" "J4"
-			(at 78.74 133.3499 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "EXTLED0"
 			(at 78.74 135.8899 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6264,8 +6396,19 @@
 				(justify left)
 			)
 		)
+		(property "Value" "EXTLED0"
+			(at 78.74 138.4299 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
 		(property "Footprint" "Connector_JST:JST_GH_SM04B-GHS-TB_1x04-1MP_P1.25mm_Horizontal"
-			(at 77.47 133.35 0)
+			(at 77.47 135.89 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6276,7 +6419,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.jst-mfg.com/product/pdf/eng/eGH.pdf"
-			(at 77.47 133.35 0)
+			(at 77.47 135.89 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6287,7 +6430,7 @@
 			)
 		)
 		(property "Description" "Connector Header Surface Mount, Right Angle 4 position 0.049\" (1.25mm)"
-			(at 77.47 133.35 0)
+			(at 77.47 135.89 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6298,7 +6441,7 @@
 			)
 		)
 		(property "KLC_S4.2_DVDD" ""
-			(at 77.47 133.35 0)
+			(at 77.47 135.89 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6309,7 +6452,7 @@
 			)
 		)
 		(property "KLC_S4.2_VREG_VOUT" ""
-			(at 77.47 133.35 0)
+			(at 77.47 135.89 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6320,7 +6463,7 @@
 			)
 		)
 		(property "Manufacturer P/N" "SM04B-GHS-TB"
-			(at 77.47 133.35 0)
+			(at 77.47 135.89 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6331,7 +6474,7 @@
 			)
 		)
 		(property "Vendor P/N" "455-1566-1-ND"
-			(at 77.47 133.35 0)
+			(at 77.47 135.89 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7481,6 +7624,210 @@
 			(project "robocup-speaker-breakout"
 				(path "/a3f1de9d-86f9-480f-aa9d-dbab770cefa0/71ff12f5-65d2-407b-b982-46d7b3105403"
 					(reference "U9")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 53.34 129.54 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp yes)
+		(fields_autoplaced yes)
+		(uuid "bbf9d345-2afe-402c-a64c-b68a31d1a8f4")
+		(property "Reference" "R24"
+			(at 55.88 128.2699 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "0"
+			(at 55.88 130.8099 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 51.562 129.54 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://industrial.panasonic.com/ww/products/pt/general-purpose-chip-resistors/models/ERJ2GE0R00X"
+			(at 53.34 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "0 Ohms Jumper Chip Resistor 0402 (1005 Metric) Automotive AEC-Q200 Thick Film"
+			(at 53.34 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Vendor P/N" "P0.0JCT-ND"
+			(at 53.34 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer P/N" "ERJ-2GE0R00X"
+			(at 53.34 129.54 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KLC_S4.2_DVDD" ""
+			(at 53.34 129.54 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KLC_S4.2_VREG_VOUT" ""
+			(at 53.34 129.54 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "2d0c6167-6e2b-497e-b285-a372514a1a08")
+		)
+		(pin "1"
+			(uuid "5bd0707c-487e-44a9-8b10-26d89aaeb270")
+		)
+		(instances
+			(project "robocup-speaker-breakout"
+				(path "/a3f1de9d-86f9-480f-aa9d-dbab770cefa0/71ff12f5-65d2-407b-b982-46d7b3105403"
+					(reference "R24")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+3.3V")
+		(at 53.34 125.73 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "c110ab1d-3a7f-4c60-8e38-3dfdcd8e0084")
+		(property "Reference" "#PWR092"
+			(at 53.34 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+3.3V"
+			(at 53.34 120.65 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 53.34 125.73 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 53.34 125.73 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
+			(at 53.34 125.73 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "bdfb864a-a332-4403-9108-4727d5ede146")
+		)
+		(instances
+			(project "robocup-speaker-breakout"
+				(path "/a3f1de9d-86f9-480f-aa9d-dbab770cefa0/71ff12f5-65d2-407b-b982-46d7b3105403"
+					(reference "#PWR092")
 					(unit 1)
 				)
 			)
