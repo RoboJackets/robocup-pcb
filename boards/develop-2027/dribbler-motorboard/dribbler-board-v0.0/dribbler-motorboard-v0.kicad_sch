@@ -1,0 +1,929 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "7d37c9fc-c142-4312-af40-b979167e951a")
+	(paper "A4")
+	(lib_symbols)
+	(sheet
+		(at 116.84 45.72)
+		(size 36.83 83.82)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 176 11 0.1176470588)
+		)
+		(uuid "03937a4e-2216-4faa-9f2f-27ca1915360b")
+		(property "Sheetname" "Microcontroller"
+			(at 116.84 45.0084 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "microcontroller.kicad_sch"
+			(at 116.84 130.1246 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "ENC_A" input
+			(at 116.84 123.19 180)
+			(uuid "1fde3876-46aa-43a2-830c-dd5339000c34")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "ENC_B" input
+			(at 116.84 125.73 180)
+			(uuid "7a6f0abc-10b5-4382-824c-eab0b0469473")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "H1" input
+			(at 116.84 101.6 180)
+			(uuid "86178ad2-d62e-4fa3-bbc6-8f01d09e4c26")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "H2" input
+			(at 116.84 104.14 180)
+			(uuid "adbb9a03-27fd-4e8b-a60e-e953546bea94")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "H3" input
+			(at 116.84 106.68 180)
+			(uuid "d53e1705-2351-4613-90f4-236757af0506")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "HS_U" output
+			(at 153.67 48.26 0)
+			(uuid "cf441eb0-176b-4601-bc4b-52e0c8c79124")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "HS_V" output
+			(at 153.67 77.47 0)
+			(uuid "74b999f5-340d-48ab-9b63-cf81f7036f20")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "HS_W" output
+			(at 153.67 107.95 0)
+			(uuid "9bf936de-ba90-414b-93db-e5cef9eba3ec")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "ISENSE_U" input
+			(at 153.67 63.5 0)
+			(uuid "5b742bcc-f8bd-4192-82f3-92c295df1064")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "ISENSE_V" input
+			(at 153.67 93.98 0)
+			(uuid "30f4f990-7d7d-4bb4-81ba-b4a71e307719")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "ISENSE_W" input
+			(at 153.67 123.19 0)
+			(uuid "b5669973-804d-455b-839d-b21d5e5f1aa3")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "LS_U" output
+			(at 153.67 50.8 0)
+			(uuid "c8ec0c3a-1585-44de-a2bf-43387e82dadc")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "LS_V" output
+			(at 153.67 80.01 0)
+			(uuid "c691ea35-3433-464e-8842-cb3f14ffd7a8")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "LS_W" output
+			(at 153.67 110.49 0)
+			(uuid "09f7b1f8-fb19-4a17-9495-a2c4b89f1d53")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "OCCOMP" input
+			(at 116.84 87.63 180)
+			(uuid "126b9a76-3608-48ba-9055-46b435ea52ca")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "OP_U_N" input
+			(at 153.67 57.15 0)
+			(uuid "29cdc805-3d2c-4bf9-8e9d-14b24ef74901")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "OP_U_O" bidirectional
+			(at 153.67 59.69 0)
+			(uuid "52f1d25f-398c-4d2f-b4f6-3ccab5b45cec")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "OP_U_P" input
+			(at 153.67 54.61 0)
+			(uuid "10f7eb5b-7fdd-4e77-bce4-725b7540f8d1")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "OP_V_N" input
+			(at 153.67 87.63 0)
+			(uuid "929645e6-a02a-429e-b371-916e6cb468f5")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "OP_V_O" bidirectional
+			(at 153.67 90.17 0)
+			(uuid "3227d245-8e13-42a8-a586-64172eb2738c")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "OP_V_P" input
+			(at 153.67 85.09 0)
+			(uuid "2c9e8465-7b32-410e-afcb-4ed7fc9669d1")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "OP_W_N" input
+			(at 153.67 116.84 0)
+			(uuid "95f00a84-130f-434e-93aa-bc55ffc96f5c")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "OP_W_O" bidirectional
+			(at 153.67 119.38 0)
+			(uuid "16b7b1b2-7365-4b81-8ac1-50687c4f469f")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "OP_W_P" input
+			(at 153.67 114.3 0)
+			(uuid "14e3c884-b160-4b11-8b3a-610e5336a86c")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "PHASE_U" bidirectional
+			(at 153.67 67.31 0)
+			(uuid "31478bb0-fe83-42bf-867b-543bc67f3f2d")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "PHASE_V" bidirectional
+			(at 153.67 97.79 0)
+			(uuid "6618c7b8-0daa-47ee-9405-8e5179485c2d")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "PHASE_W" bidirectional
+			(at 153.67 127 0)
+			(uuid "7e471939-dc6b-4733-bf97-4ab697e5666d")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "SPI1_CE_USART2_RX" bidirectional
+			(at 116.84 67.31 180)
+			(uuid "db6e3e6c-2f4d-47a0-99f8-baf545742201")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "SPI1_MISO" bidirectional
+			(at 116.84 69.85 180)
+			(uuid "61aaa0fd-0371-4f9f-b522-44538b926955")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "SPI1_MOSI_USART2_TX" bidirectional
+			(at 116.84 72.39 180)
+			(uuid "bf1b3f6b-2b66-4c5e-a15a-07a8d0cfbe9e")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "SPI1_SCK" bidirectional
+			(at 116.84 74.93 180)
+			(uuid "ceda2b51-2be6-4a48-89c9-8c50e90693b3")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "SWD_CLK" bidirectional
+			(at 116.84 77.47 180)
+			(uuid "4efc21a6-317c-464e-9eb3-2af06db25edc")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "SWD_IO" bidirectional
+			(at 116.84 80.01 180)
+			(uuid "6dbb3891-88b6-4832-8466-c989cde44998")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "dribbler-motorboard-v0"
+				(path "/7d37c9fc-c142-4312-af40-b979167e951a"
+					(page "7")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 162.56 76.2)
+		(size 22.86 22.86)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 176 11 0.1176470588)
+		)
+		(uuid "84c5db92-4afe-4995-a0e1-79b8a825e013")
+		(property "Sheetname" "Motor Phase V"
+			(at 162.56 75.4884 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "motor_phase.kicad_sch"
+			(at 162.56 99.6446 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "HS_{x}" input
+			(at 162.56 77.47 180)
+			(uuid "da5155cf-507a-445a-8ee0-129997ccd724")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "LS_{x}" input
+			(at 162.56 80.01 180)
+			(uuid "fce59b5c-5a6b-4a2a-a1db-1f9d1087477b")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "OP_N" output
+			(at 162.56 87.63 180)
+			(uuid "a45887db-e265-4ee3-b462-a030a1b4c321")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "OP_O" bidirectional
+			(at 162.56 90.17 180)
+			(uuid "0a2af214-9ea8-4ca7-bbb5-61d1488004c1")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "OP_P" output
+			(at 162.56 85.09 180)
+			(uuid "62cebfef-d21c-4f62-a283-723cd1c4ec7d")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "PHASE_{x}" input
+			(at 185.42 77.47 0)
+			(uuid "fc7587ac-72ed-4514-827a-402c469b096e")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "SHUNT_P" input
+			(at 185.42 80.01 0)
+			(uuid "eb43f172-24f4-4885-845a-7dcede304827")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "dribbler-motorboard-v0"
+				(path "/7d37c9fc-c142-4312-af40-b979167e951a"
+					(page "3")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 194.31 46.99)
+		(size 22.86 52.07)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 176 11 0.1176470588)
+		)
+		(uuid "bcec7d22-930f-460a-9958-2961b95a11c6")
+		(property "Sheetname" "Motor Interface"
+			(at 194.31 46.2784 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "motor_interface.kicad_sch"
+			(at 194.31 99.6446 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "dribbler-motorboard-v0"
+				(path "/7d37c9fc-c142-4312-af40-b979167e951a"
+					(page "5")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 73.66 77.47)
+		(size 22.86 21.59)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 176 11 0.1176470588)
+		)
+		(uuid "be6c398c-2890-45a3-8e6e-77d65129b319")
+		(property "Sheetname" "Overcurrent Protection"
+			(at 73.66 76.7584 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "overcurrent_protection.kicad_sch"
+			(at 73.66 99.6446 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "dribbler-motorboard-v0"
+				(path "/7d37c9fc-c142-4312-af40-b979167e951a"
+					(page "6")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 162.56 46.99)
+		(size 22.86 21.59)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 176 11 0.1176470588)
+		)
+		(uuid "c0b216c9-2268-483f-9e32-275fa93793cc")
+		(property "Sheetname" "Motor Phase U"
+			(at 162.56 46.2784 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "motor_phase.kicad_sch"
+			(at 162.56 69.1646 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "HS_{x}" input
+			(at 162.56 48.26 180)
+			(uuid "82d22b7d-49c7-463d-8e24-8e0877d28d02")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "LS_{x}" input
+			(at 162.56 50.8 180)
+			(uuid "ed835efd-39ac-4876-aff7-0d8d137f85c7")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "OP_N" output
+			(at 162.56 57.15 180)
+			(uuid "a25f2c9c-8441-4645-bb8b-6083826243f2")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "OP_O" bidirectional
+			(at 162.56 59.69 180)
+			(uuid "1be100fd-d486-40c1-8415-c86668606960")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "OP_P" output
+			(at 162.56 54.61 180)
+			(uuid "fdf41708-54bc-4c17-ba4e-9eff8be6cd31")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "PHASE_{x}" input
+			(at 185.42 48.26 0)
+			(uuid "22f71339-28e9-4aff-b5cf-9e63ea0cdeb3")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "SHUNT_P" input
+			(at 185.42 50.8 0)
+			(uuid "811c78d7-4d57-4f11-b365-da0ef2fe0064")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "dribbler-motorboard-v0"
+				(path "/7d37c9fc-c142-4312-af40-b979167e951a"
+					(page "2")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 162.56 106.68)
+		(size 22.86 21.59)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 176 11 0.1176470588)
+		)
+		(uuid "e085c01f-e259-45ce-851a-e0836fd5fe4f")
+		(property "Sheetname" "Motor Phase W"
+			(at 162.56 105.9684 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "motor_phase.kicad_sch"
+			(at 162.56 128.8546 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "HS_{x}" input
+			(at 162.56 107.95 180)
+			(uuid "38e056a5-fc69-4fed-b64b-65ebafa95815")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "LS_{x}" input
+			(at 162.56 110.49 180)
+			(uuid "a95cea35-d145-4e69-aa85-2fa1b373151b")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "OP_N" output
+			(at 162.56 116.84 180)
+			(uuid "0699da40-947a-4050-9a43-af1365a836fe")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "OP_O" bidirectional
+			(at 162.56 119.38 180)
+			(uuid "8b736a7f-d502-4868-b9a9-59179f841897")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "OP_P" output
+			(at 162.56 114.3 180)
+			(uuid "a7f648e5-9821-429f-a648-e89a61e78ec9")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "PHASE_{x}" input
+			(at 185.42 107.95 0)
+			(uuid "3382754a-f260-443c-be3d-9d7284424b28")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "SHUNT_P" input
+			(at 185.42 110.49 0)
+			(uuid "29b50b8b-3acf-44ee-ad92-c9859b0f7ed0")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "dribbler-motorboard-v0"
+				(path "/7d37c9fc-c142-4312-af40-b979167e951a"
+					(page "4")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 73.66 107.95)
+		(size 22.86 21.59)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 176 11 0.1176470588)
+		)
+		(uuid "e706b651-4f5b-49b1-b752-4d773f33fac2")
+		(property "Sheetname" "Temperature Sensor"
+			(at 73.66 107.2384 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "temperature_sensor.kicad_sch"
+			(at 73.66 130.1246 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "TEMP_SENSE" output
+			(at 96.52 118.11 0)
+			(uuid "bc45309e-e543-494c-a8ce-ca9487044c53")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "dribbler-motorboard-v0"
+				(path "/7d37c9fc-c142-4312-af40-b979167e951a"
+					(page "9")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 73.66 45.72)
+		(size 22.86 22.86)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 176 11 0.1176470588)
+		)
+		(uuid "f5c6041e-de80-44a4-b8e2-3ca99d3a305f")
+		(property "Sheetname" "Power and Data Connectors"
+			(at 73.66 45.0084 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "power_data_connectors.kicad_sch"
+			(at 73.66 69.1646 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "dribbler-motorboard-v0"
+				(path "/7d37c9fc-c142-4312-af40-b979167e951a"
+					(page "8")
+				)
+			)
+		)
+	)
+	(sheet_instances
+		(path "/"
+			(page "1")
+		)
+	)
+	(embedded_fonts no)
+)
